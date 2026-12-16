@@ -1,0 +1,11 @@
+<Project>
+
+  <!--
+    Since the .NET 8 SDK, "dotnet pack" defaults to the Release configuration for net8.0 and newer projects.
+    The CI pipeline builds in Debug and then packs without a rebuild, so pack must use Debug too.
+  -->
+  <PropertyGroup>
+    <PackRelease>false</PackRelease>
+  </PropertyGroup>
+
+</Project>

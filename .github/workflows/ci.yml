@@ -1,0 +1,14 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    if: github.repository_owner == 'KubeRocketCI'
+    uses: KubeRocketCI/tmpl-ci/.github/workflows/dotnet.yml@v1
